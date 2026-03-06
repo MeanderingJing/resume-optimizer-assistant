@@ -2,6 +2,14 @@
 
 A single-page app that analyzes your resume against a job posting using the Claude API. Upload your resume (PDF or DOCX), paste the job description, and get a **relevance map**, an **optimized resume** tailored to the role, and a **gap analysis** with a concrete one-week action plan to close the top gaps.
 
+![Resume Optimizer UI](docs/resume-optimizer-UI.png)
+
+### After clicking "Analyze My Resume"
+
+| Relevance Map | Gap Analysis | Action Plan |
+|---------------|--------------|-------------|
+| ![Relevance Map](docs/resume-optimizer-revevance-map.png) | ![Gap Analysis](docs/resume-optimizer-gap-analysis.png) | ![Action Plan](docs/resume-optimizer-action-plan.png) |
+
 ## Prerequisites
 
 - **Node.js 18+**
